@@ -24,7 +24,7 @@ jobs:
 
       - name: ping
         env:
-          BASE: https://yeoungju-lms.vercel.app
+          BASE: https://www.yeongjuedu.com
           TZ: Asia/Seoul
         run: |
           set -u
